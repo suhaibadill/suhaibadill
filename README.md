@@ -11,6 +11,9 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer" alt="Typing SVG" />
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=suhaibadill&label=visitors&color=0e75b6&style=flat" alt="visitors" width="150" />
+</p>
 </br>
 
 <div align="center">
@@ -18,7 +21,7 @@
   <a href="https://www.linkedin.com/in/suhaib/">linkedin</a> | 
   <a href="https://twitter.com/suhaibadill">twitter</a>
  <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=suhaibadill&label=visitors&color=0e75b6&style=flat" alt="visitors" />
+
 </p>
 </div>
 </div>

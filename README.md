@@ -25,7 +25,7 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
 ```javascript
 class SoftwareEngineer {
@@ -47,7 +47,7 @@ me.sayHi();
 ```
 ---
 
-### 🛠 Skills
+### Skills
 
 <div align="center">
 

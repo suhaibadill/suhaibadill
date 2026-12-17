@@ -17,7 +17,9 @@
  <a href="#">portfolio</a> | 
   <a href="https://www.linkedin.com/in/suhaib/">linkedin</a> | 
   <a href="https://twitter.com/suhaibadill">twitter</a>
- 
+ <p align="right">
+  <img src="https://komarev.com/ghpvc/?username=suhaibadill&label=visitors&color=0e75b6&style=flat" alt="visitors" />
+</p>
 </div>
 </div>
 

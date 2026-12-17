@@ -16,7 +16,7 @@
 <div align="center">
  <a href="#">portfolio</a> | 
   <a href="https://www.linkedin.com/in/suhaib/">linkedin</a> | 
-  <a href="https://twitter.com/suhaib">twitter</a>
+  <a href="https://twitter.com/suhaibadill">twitter</a>
  
 </div>
 </div>

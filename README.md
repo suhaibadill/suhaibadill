@@ -12,8 +12,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer" alt="Typing SVG" />
 <p align="right">
-  <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=visitors&color=0e75b6&style=flat" alt="visitors" />
+ <p align="right">
+  <img src="https://komarev.com/ghpvc/?username=suhaibadill&label=visitors&color=0e75b6&style=flat" alt="visitors" />
 </p>
 </p>
 </br>

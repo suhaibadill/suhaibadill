@@ -69,7 +69,7 @@ me.sayHi();
   <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40" style="object-fit: contain;" />
   &nbsp;&nbsp;
 
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" style="object-fit: contain;" />
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="35" height="35" style="object-fit: contain;" />
 </div>
 
 ---
